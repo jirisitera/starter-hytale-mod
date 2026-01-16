@@ -1,0 +1,19 @@
+{
+  "Group": "com.japicraft",
+  "Name": "StarterHytaleMod",
+  "Version": "1.0",
+  "Description": "A starter mod for Hytale.",
+  "Authors": [
+    {
+      "Name": "japicraft",
+      "Email": "contact@japicraft.com",
+      "Url": "https://japicraft.com"
+    }
+  ],
+  "Website": "https://japicraft.com",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "Main": "com.japicraft.StarterHytaleMod"
+}
